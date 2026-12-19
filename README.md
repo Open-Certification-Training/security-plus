@@ -3,8 +3,8 @@
 
 Use this template to build an exam question bank for the Open Certification Training Project.
 
-- **Exam Name:** ComTIA Security+
-- **Exam Version:** ESY0-801
+- **Exam Name:** CompTIA Security+
+- **Exam Version:** SY0-801
 - **Project Status:** In Development
 
 You can practice with published datasets at [CertPrep](https://certprep.org/) and contribute questions through the [Workshop](https://workshop.certprep.org/).
