@@ -1,5 +1,5 @@
 {
-  "name": "certification-question-bank-template",
+  "name": "security-plus-question-bank",
   "private": true,
   "type": "module",
   "engines": {
@@ -12,7 +12,8 @@
     "test": "node --test",
     "test:spelling": "node --test scripts/spelling-smoke.mjs"
   },
-  "questionDirectories": ["EXAM-VERSION"],
+  "questionDirectories": ["SY0-801"],
+  "allowOutlineOnly": ["SY0-801"],
   "devDependencies": {
     "ajv": "8.20.0",
     "prettier": "3.9.10"

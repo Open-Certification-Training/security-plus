@@ -1,0 +1,12 @@
+{
+  "objective": "5.4",
+  "topics": [
+    {
+      "id": "compliance-monitoring",
+      "title": "Compliance monitoring",
+      "outcomes": [
+        "Describe how attestations and employee acknowledgments document compliance."
+      ]
+    }
+  ]
+}

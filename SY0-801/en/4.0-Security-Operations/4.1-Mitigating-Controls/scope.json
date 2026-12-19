@@ -1,0 +1,12 @@
+{
+  "objective": "4.1",
+  "topics": [
+    {
+      "id": "system-hardening",
+      "title": "System hardening",
+      "outcomes": [
+        "Select a configuration change that reduces exposure while keeping a required service available."
+      ]
+    }
+  ]
+}

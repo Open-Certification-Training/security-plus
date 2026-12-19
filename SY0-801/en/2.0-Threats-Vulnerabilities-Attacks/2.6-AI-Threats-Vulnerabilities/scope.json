@@ -1,0 +1,13 @@
+{
+  "objective": "2.6",
+  "topics": [
+    {
+      "id": "sensitive-data-exposure",
+      "title": "Sensitive data exposure",
+      "terms": ["ai"],
+      "outcomes": [
+        "Recognize when sending internal data to an AI service could disclose confidential information."
+      ]
+    }
+  ]
+}

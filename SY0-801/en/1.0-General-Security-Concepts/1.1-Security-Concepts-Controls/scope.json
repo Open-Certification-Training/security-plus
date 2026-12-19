@@ -1,0 +1,12 @@
+{
+  "objective": "1.1",
+  "topics": [
+    {
+      "id": "control-types",
+      "title": "Control types",
+      "outcomes": [
+        "Classify a control by whether it prevents, detects or corrects a security problem."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "objective": "5.6",
+  "topics": [
+    {
+      "id": "reporting-suspicious-messages",
+      "title": "Reporting suspicious messages",
+      "outcomes": [
+        "Select a reporting action for an employee who receives a suspicious message."
+      ]
+    }
+  ]
+}

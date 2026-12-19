@@ -1,0 +1,12 @@
+{
+  "objective": "4.2",
+  "topics": [
+    {
+      "id": "asset-life-cycle",
+      "title": "Asset life cycle",
+      "outcomes": [
+        "Explain how ownership and inventory records support secure retirement of devices."
+      ]
+    }
+  ]
+}

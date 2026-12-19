@@ -1,0 +1,12 @@
+{
+  "objective": "4.6",
+  "topics": [
+    {
+      "id": "automated-workflows",
+      "title": "Automated workflows",
+      "outcomes": [
+        "Identify a step in an automated response that needs human approval."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "objective": "3.3",
+  "topics": [
+    {
+      "id": "data-states",
+      "title": "Data states",
+      "outcomes": [
+        "Select protections for sensitive records in storage, in transit and in use."
+      ]
+    }
+  ]
+}

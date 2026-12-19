@@ -12,7 +12,10 @@ const schema = await readFile(
 );
 const questionFile = "Sample Exam/en/1-Domain/1-Objective/network devices.json";
 const configFile = ".github/quality/package.json";
+const secondId = "33165f33-119d-40bd-95c3-409ccbb64dfa";
+const thirdId = "0b6f1a52-7c3e-4d0a-9c1f-5e2a8d47b396";
 const validQuestion = {
+  id: "59ea4f60-ce3a-4991-b47a-8647834d6643",
   questionText: "Which options are network devices? Select all that apply.",
   answerOptions: ["Router", "Switch", "Spreadsheet"],
   correctAnswers: [0, 1],
@@ -279,7 +282,10 @@ test("checks question topics against the objective's scope", async (t) => {
   const root = await outlineFixture(t);
   await writeFile(
     path.join(root, questionFile),
-    JSON.stringify([taggedQuestion, { ...validQuestion, topics: ["cables"] }]),
+    JSON.stringify([
+      taggedQuestion,
+      { ...validQuestion, id: secondId, topics: ["cables"] },
+    ]),
   );
   assert.deepEqual((await checkRepository(root, "validate")).errors, [
     `${questionFile}:/1/topics/0: unknown topic "cables"`,
@@ -307,7 +313,7 @@ test("checks secondary objectives against the exam's objectives", async (t) => {
   assert.deepEqual((await checkRepository(root, "validate")).errors, []);
   await write([
     taggedQuestion,
-    { ...taggedQuestion, secondaryObjectives: ["1", "9"] },
+    { ...taggedQuestion, id: secondId, secondaryObjectives: ["1", "9"] },
   ]);
   assert.deepEqual((await checkRepository(root, "validate")).errors, [
     `${questionFile}:/1/secondaryObjectives/0: "1" is already the primary objective`,
@@ -322,13 +328,20 @@ test("without exam.json, secondary objectives must name an objective folder", as
   });
   const translated = "Sample Exam/fr/1-Domain/2-Other/cables.json";
   await mkdir(path.dirname(path.join(root, translated)), { recursive: true });
-  await writeFile(path.join(root, translated), JSON.stringify([validQuestion]));
+  // A translation is a question of its own, with its own permanent ID.
+  await writeFile(
+    path.join(root, translated),
+    JSON.stringify([{ ...validQuestion, id: secondId }]),
+  );
   assert.deepEqual((await checkRepository(root, "validate")).errors, [
     `${questionFile}:/0/secondaryObjectives/0: unknown objective "2"`,
   ]);
   const other = "Sample Exam/en/1-Domain/2-Other/cables.json";
   await mkdir(path.dirname(path.join(root, other)), { recursive: true });
-  await writeFile(path.join(root, other), JSON.stringify([validQuestion]));
+  await writeFile(
+    path.join(root, other),
+    JSON.stringify([{ ...validQuestion, id: thirdId }]),
+  );
   assert.deepEqual((await checkRepository(root, "validate")).errors, []);
 });
 
@@ -346,11 +359,29 @@ test("reserved files need their schema and do not count as question topics", asy
   );
 });
 
+test("an exam opted into outline-only validation still needs an exam file", async (t) => {
+  const root = await outlineFixture(t);
+  await writeFile(
+    path.join(root, configFile),
+    JSON.stringify({
+      questionDirectories: ["Sample Exam"],
+      allowOutlineOnly: ["Sample Exam"],
+    }),
+  );
+  await rm(path.join(root, questionFile));
+  assert.deepEqual((await checkRepository(root, "validate")).errors, []);
+  await rm(path.join(root, outlineFiles.exam));
+  assert.deepEqual((await checkRepository(root, "validate")).errors, [
+    "Sample Exam: no valid JSON topic files found",
+  ]);
+});
+
 test("accepts multiple question types together in one topic", async (t) => {
   const root = await fixture(t);
   const questions = [
     validQuestion,
     {
+      id: secondId,
       questionType: "true-false",
       questionText: "A router can connect IP networks.",
       answerOptions: ["True", "False"],
@@ -386,6 +417,7 @@ test("checks answer bounds against each question's own options and reports both 
     JSON.stringify([
       { ...validQuestion, correctAnswers: 3 },
       {
+        id: secondId,
         questionText: "Choose an option.",
         answerOptions: ["One", "Two"],
         correctAnswers: [0, 2],
@@ -728,4 +760,26 @@ test("the formatting CLI fails until the formatting fix is applied", async (t) =
   });
   assert.match(output, /JSON check passed/);
   assert.deepEqual((await checkRepository(root, "check")).errors, []);
+});
+
+test("rejects missing and malformed permanent IDs", async (t) => {
+  for (const id of [undefined, "bad"]) {
+    const root = await fixture(t, { ...validQuestion, id });
+    assert.match(
+      (await checkRepository(root, "validate")).errors.join(" "),
+      /id/,
+    );
+  }
+});
+
+test("rejects duplicate question IDs across files", async (t) => {
+  const root = await fixture(t);
+  await writeFile(
+    path.join(root, objective, "second.json"),
+    JSON.stringify([validQuestion]),
+  );
+  assert.match(
+    (await checkRepository(root, "validate")).errors.join(" "),
+    /duplicate question id/,
+  );
 });

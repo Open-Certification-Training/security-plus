@@ -1,0 +1,12 @@
+{
+  "objective": "2.3",
+  "topics": [
+    {
+      "id": "social-engineering",
+      "title": "Social engineering",
+      "outcomes": [
+        "Identify the communication channel and impersonation tactic in a fraudulent request."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sourcePage": 27,
+  "categories": [
+    {
+      "title": "Equipment",
+      "items": ["Laptop", "Firewall", "Router", "Switch"]
+    },
+    {
+      "title": "Spare hardware",
+      "items": ["Network adapters", "Backup power supplies"]
+    },
+    {
+      "title": "Software",
+      "items": ["Linux", "Windows", "Packet capture tools"]
+    },
+    {
+      "title": "Tools",
+      "items": ["Wireless analyzer", "Network mapping tool"]
+    },
+    { "title": "Other", "items": ["Network diagrams", "Example log files"] }
+  ]
+}

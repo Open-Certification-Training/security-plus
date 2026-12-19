@@ -1,0 +1,12 @@
+{
+  "objective": "3.1",
+  "topics": [
+    {
+      "id": "cloud-responsibility",
+      "title": "Cloud responsibility",
+      "outcomes": [
+        "Compare responsibility for securing applications and infrastructure in cloud and on-premises deployments."
+      ]
+    }
+  ]
+}

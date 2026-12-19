@@ -1,0 +1,12 @@
+{
+  "objective": "5.3",
+  "topics": [
+    {
+      "id": "vendor-oversight",
+      "title": "Vendor oversight",
+      "outcomes": [
+        "Identify evidence that a supplier continues to meet its security obligations."
+      ]
+    }
+  ]
+}

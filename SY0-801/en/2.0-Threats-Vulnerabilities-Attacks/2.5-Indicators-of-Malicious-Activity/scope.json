@@ -1,0 +1,12 @@
+{
+  "objective": "2.5",
+  "topics": [
+    {
+      "id": "account-activity",
+      "title": "Account activity",
+      "outcomes": [
+        "Interpret unusual sign-in patterns alongside account lockouts to assess possible misuse."
+      ]
+    }
+  ]
+}

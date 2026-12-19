@@ -1,0 +1,12 @@
+{
+  "objective": "5.5",
+  "topics": [
+    {
+      "id": "audit-evidence",
+      "title": "Audit evidence",
+      "outcomes": [
+        "Choose records and interviews that support a review of access permissions."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "objective": "3.2",
+  "topics": [
+    {
+      "id": "security-zones",
+      "title": "Security zones",
+      "outcomes": [
+        "Place a public web service and its private database in appropriate network zones."
+      ]
+    }
+  ]
+}

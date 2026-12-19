@@ -1,0 +1,13 @@
+{
+  "objective": "3.4",
+  "topics": [
+    {
+      "id": "recovery-objectives",
+      "title": "Recovery objectives",
+      "terms": ["rpo", "rto"],
+      "outcomes": [
+        "Distinguish tolerable data loss from the target time to restore a service."
+      ]
+    }
+  ]
+}

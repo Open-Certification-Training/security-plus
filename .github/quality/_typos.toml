@@ -9,3 +9,5 @@ locale = "en-us"
 
 # Add intentional technical terms here, for example: acr = "acr".
 [default.extend-words]
+# Recovery time objective (RTO) appears in the exam outline.
+RTO = "RTO"

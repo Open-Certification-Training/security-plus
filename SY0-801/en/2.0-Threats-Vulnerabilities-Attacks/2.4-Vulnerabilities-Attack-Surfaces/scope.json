@@ -1,0 +1,12 @@
+{
+  "objective": "2.4",
+  "topics": [
+    {
+      "id": "exposed-services",
+      "title": "Exposed services",
+      "outcomes": [
+        "Explain how an unnecessary network service expands the set of ways a system can be reached."
+      ]
+    }
+  ]
+}

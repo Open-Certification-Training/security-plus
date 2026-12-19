@@ -1,0 +1,13 @@
+{
+  "objective": "4.4",
+  "topics": [
+    {
+      "id": "event-correlation",
+      "title": "Event correlation",
+      "terms": ["siem"],
+      "outcomes": [
+        "Explain how a monitoring platform combines events from several systems into one alert."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "objective": "5.1",
+  "topics": [
+    {
+      "id": "policies-procedures",
+      "title": "Policies and procedures",
+      "outcomes": [
+        "Distinguish a policy that sets an access requirement from a procedure that implements it."
+      ]
+    }
+  ]
+}

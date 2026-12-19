@@ -1,0 +1,12 @@
+{
+  "objective": "4.7",
+  "topics": [
+    {
+      "id": "containment-recovery",
+      "title": "Containment and recovery",
+      "outcomes": [
+        "Distinguish actions that limit the spread of an incident from actions that restore service."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "objective": "4.5",
+  "topics": [
+    {
+      "id": "authentication-factors",
+      "title": "Authentication factors",
+      "terms": ["mfa"],
+      "outcomes": [
+        "Select independent factors for a multifactor sign-in process."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "terms": [
+    {
+      "id": "ai",
+      "name": "Artificial intelligence",
+      "abbreviation": "AI",
+      "officialAcronym": true,
+      "sourcePage": 24
+    },
+    {
+      "id": "cab",
+      "name": "Change advisory board",
+      "abbreviation": "CAB",
+      "officialAcronym": true,
+      "sourcePage": 24
+    },
+    {
+      "id": "cve",
+      "name": "Common Vulnerabilities and Exposures",
+      "abbreviation": "CVE",
+      "officialAcronym": true,
+      "sourcePage": 24
+    },
+    {
+      "id": "cvss",
+      "name": "Common Vulnerability Scoring System",
+      "abbreviation": "CVSS",
+      "officialAcronym": true,
+      "sourcePage": 24
+    },
+    {
+      "id": "mfa",
+      "name": "Multifactor authentication",
+      "abbreviation": "MFA",
+      "officialAcronym": true,
+      "sourcePage": 25
+    },
+    {
+      "id": "pki",
+      "name": "Public key infrastructure",
+      "abbreviation": "PKI",
+      "officialAcronym": true,
+      "sourcePage": 25
+    },
+    {
+      "id": "rpo",
+      "name": "Recovery point objective",
+      "abbreviation": "RPO",
+      "officialAcronym": true,
+      "sourcePage": 25
+    },
+    {
+      "id": "rto",
+      "name": "Recovery time objective",
+      "abbreviation": "RTO",
+      "officialAcronym": true,
+      "sourcePage": 25
+    },
+    {
+      "id": "siem",
+      "name": "Security information and event management",
+      "abbreviation": "SIEM",
+      "officialAcronym": true,
+      "sourcePage": 26
+    }
+  ]
+}

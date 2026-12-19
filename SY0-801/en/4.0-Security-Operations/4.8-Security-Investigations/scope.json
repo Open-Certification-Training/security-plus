@@ -1,0 +1,12 @@
+{
+  "objective": "4.8",
+  "topics": [
+    {
+      "id": "event-timelines",
+      "title": "Event timelines",
+      "outcomes": [
+        "Correlate timestamps from system and application logs to reconstruct an incident."
+      ]
+    }
+  ]
+}

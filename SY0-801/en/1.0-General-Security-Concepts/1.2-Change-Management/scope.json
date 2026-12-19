@@ -1,0 +1,13 @@
+{
+  "objective": "1.2",
+  "topics": [
+    {
+      "id": "change-approvals",
+      "title": "Change approvals",
+      "terms": ["cab"],
+      "outcomes": [
+        "Identify the evidence a change advisory board needs before approving a production change."
+      ]
+    }
+  ]
+}

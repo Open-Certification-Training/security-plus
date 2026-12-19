@@ -1,0 +1,13 @@
+{
+  "objective": "1.3",
+  "topics": [
+    {
+      "id": "certificate-trust",
+      "title": "Certificate trust",
+      "terms": ["pki"],
+      "outcomes": [
+        "Explain how a certificate binds a public key to an identity."
+      ]
+    }
+  ]
+}
