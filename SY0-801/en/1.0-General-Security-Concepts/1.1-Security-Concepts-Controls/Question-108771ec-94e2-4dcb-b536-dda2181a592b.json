@@ -1,0 +1,14 @@
+[
+  {
+    "id": "108771ec-94e2-4dcb-b536-dda2181a592b",
+    "difficulty": "easy",
+    "questionText": "Which security principle ensures that the contents of data can be attributed to an author or system?",
+    "answerOptions": [
+      "Confidentiality",
+      "Availability",
+      "Integrity",
+      "Non-repudiation"
+    ],
+    "correctAnswers": [3]
+  }
+]
