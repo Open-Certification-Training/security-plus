@@ -1,0 +1,11 @@
+[
+  {
+    "id": "52d92d50-17a7-415b-8a1f-b30c85bde715",
+    "difficulty": "easy",
+    "explanation": "A CA is a trusted third party in PKI that validates the identity of a requester and signs a digital certificate that binds that identity to a public key.",
+    "questionText": "A certificate authority (CA) issues a digital certificate that confirms the certificate's owner identity and connects it to a public key.",
+    "questionType": "true-false",
+    "answerOptions": ["True", "False"],
+    "correctAnswers": [0]
+  }
+]
