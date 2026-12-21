@@ -1,0 +1,15 @@
+[
+  {
+    "id": "38f478e2-126d-4485-9a6b-293bf42e4bda",
+    "difficulty": "easy",
+    "explanation": "Hashing produces a fixed-length string and is one-way, so the hash can not be reversed. If even one bit of the file changes, the hash changes, so hashes are used to verify integrity. Hashing does not provide confidentiality since it isn't encryption.  key exchange is done by algorithms such as Diffie-Hellman or RSA.",
+    "questionText": "What is the main security purpose of hashing a file?",
+    "answerOptions": [
+      "To exchange keys between two systems",
+      "To keep the file hidden from unauthorized viewers",
+      "To change the file back to its original form later",
+      "To verify that the file has not been altered"
+    ],
+    "correctAnswers": [3]
+  }
+]
