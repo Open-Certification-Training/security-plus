@@ -1,0 +1,14 @@
+[
+  {
+    "id": "4a96b995-fbd0-46ba-ad25-c38e823fabcd",
+    "difficulty": "easy",
+    "questionText": "Which security principle ensures that systems remain online when needed to be utilized?",
+    "answerOptions": [
+      "Confidentiality",
+      "Availability",
+      "Integrity",
+      "Non-repudiation"
+    ],
+    "correctAnswers": [1]
+  }
+]
