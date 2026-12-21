@@ -1,0 +1,15 @@
+[
+  {
+    "id": "d7726f83-0863-4cd3-bebf-7bb66fc6ed9f",
+    "difficulty": "easy",
+    "explanation": "In asymmetric encryption, the public and private key are a connected pair. Data encrypted using the recipient's public key, which anyone can have, can only be decrypted with the matching private key that only the recipient has. The private key belongs only to the recipient, which is what keeps the message confidential. The sender's public key cannot decrypt data encrypted with the recipient's public key because the two key pairs are not related. The CA's public key is used to verify the CA's signature on a digital certificate, and symmetric encryption uses one identical key on both the recipient's and sender's sides, which is not how this scenario works.",
+    "questionText": "In the Public Key Infrastructure (PKI), a message was encrypted with the recipient's public key. Which key does the recipient use to decrypt the message?",
+    "answerOptions": [
+      "The certificate authority's public key",
+      "A shared symmetric session key",
+      "The recipient's own private key",
+      "The sender's own public key"
+    ],
+    "correctAnswers": [2]
+  }
+]
