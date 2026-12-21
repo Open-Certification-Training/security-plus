@@ -1,0 +1,9 @@
+[
+  {
+    "id": "7a5bda25-9866-4b20-8731-0ece388a52e9",
+    "difficulty": "easy",
+    "questionText": "A badge reader that unlocks a door belongs to which category of control?",
+    "answerOptions": ["Physical", "Mangerial", "Operational", "Detective"],
+    "correctAnswers": [0]
+  }
+]
