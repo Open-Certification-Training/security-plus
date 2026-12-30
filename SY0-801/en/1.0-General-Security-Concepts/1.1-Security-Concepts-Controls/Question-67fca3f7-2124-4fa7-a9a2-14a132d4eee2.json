@@ -1,0 +1,14 @@
+[
+  {
+    "id": "67fca3f7-2124-4fa7-a9a2-14a132d4eee2",
+    "difficulty": "easy",
+    "questionText": "Which security principle ensures that data can’t be tampered with?",
+    "answerOptions": [
+      "Confidentiality",
+      "Availability",
+      "Integrity",
+      "Non-repudiation"
+    ],
+    "correctAnswers": [2]
+  }
+]
